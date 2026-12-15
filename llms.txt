@@ -1,0 +1,26 @@
+# ZENDEX: Cryptographically Agile DeFi
+
+> A ZK stack for future-proof DeFi, truth-protecting modularity, and verifiable private execution. Documentation describes an architectural vision. Proposed capabilities are not necessarily deployed.
+
+## Core documents
+
+- [README.md](README.md): project identity and status notice.
+- [PRINCIPLES.md](docs/PRINCIPLES.md): five architectural principles.
+- [ARCHITECTURE.md](docs/ARCHITECTURE.md): layered model and required specifications.
+- [ROADMAP.md](ROADMAP.md): implemented, in development, proposed, and research items.
+- [GLOSSARY.md](docs/GLOSSARY.md): definitions of terms.
+- [CITATION-GUIDE.md](docs/CITATION-GUIDE.md): how to cite this repository.
+
+## Proposals
+
+- [ZCIP-000](governance/ZCIP-000-process.md): proposal process and template.
+- [ZCIP-001](governance/ZCIP-001-cryptographic-agility-principles.md): cryptographic agility principles.
+
+## Policy
+
+- [SECURITY.md](SECURITY.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+
+## Status labels
+
+Use these labels when describing any capability: Implemented, In development, Proposed, Research.

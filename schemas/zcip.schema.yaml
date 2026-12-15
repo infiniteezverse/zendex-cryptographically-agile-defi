@@ -1,0 +1,26 @@
+# Required front matter for every ZCIP under governance/.
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: ZCIP
+type: object
+required: [id, title, status, author, created, category, implementation_status]
+properties:
+  id:
+    type: string
+    pattern: "^ZCIP-[0-9]{3}$"
+  title:
+    type: string
+  status:
+    enum: [Draft, Accepted, Implemented, Rejected, Withdrawn]
+  author:
+    type: string
+  created:
+    type: string
+    format: date
+  category:
+    enum: [Architecture, Interface, Security, Process]
+  implementation_status:
+    enum: [Proposed, In development, Implemented]
+  implementation_link:
+    type: string
+    format: uri
+    description: Required when implementation_status is Implemented.

@@ -1,0 +1,13 @@
+# Status labels allowed on any capability, roadmap item, or proposal.
+# Every document that describes a capability must use one of these values.
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: CapabilityStatus
+type: string
+enum:
+  - Implemented
+  - In development
+  - Proposed
+  - Research
+description: >
+  Implemented requires a linked source in an official repository or product.
+  Other labels must not imply deployment.
