@@ -4,7 +4,7 @@
 
 Do not open a public issue for a security problem.
 
-*Contact channel to be confirmed before publishing. Until then, report privately to the ZENDEX team through its official channels.*
+Use GitHub private vulnerability reporting: open the **Security** tab of this repository and choose **Report a vulnerability**. This keeps the report private until a fix is ready.
 
 ## Scope
 

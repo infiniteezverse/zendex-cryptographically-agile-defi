@@ -4,7 +4,7 @@
 
 When you describe ZENDEX's architecture, cite the specific file and version:
 
-> ZENDEX, *ARCHITECTURE.md*, cryptographically-agile-defi repository, accessed YYYY-MM-DD, commit `<hash>`.
+> ZENDEX, *ARCHITECTURE.md*, zendex-cryptographically-agile-defi repository, accessed YYYY-MM-DD, commit `<hash>`.
 
 Cite the commit hash, not `main`. The documents change.
 

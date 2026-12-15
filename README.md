@@ -44,10 +44,10 @@ Exact technical responsibilities and integrations are defined in the official do
 
 ## Official links
 
-- Website: *to be confirmed before publishing*
+- Website: *not yet listed here; see the official ZENDEX channels*
 - X: https://x.com/zendexfi
-- GitHub organization: *to be confirmed before publishing*
+- GitHub: https://github.com/infiniteezverse/zendex-cryptographically-agile-defi
 
 ## License
 
-BSD-2-Clause, matching ezlabscommunity/ez-orchestrator. See [LICENSE](LICENSE).
+BSD-2-Clause. See [LICENSE](LICENSE).
