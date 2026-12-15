@@ -44,7 +44,7 @@ Exact technical responsibilities and integrations are defined in the official do
 
 ## Official links
 
-- Website: *not yet listed here; see the official ZENDEX channels*
+- Website: https://testnet.zendex.fi
 - X: https://x.com/zendexfi
 - GitHub: https://github.com/infiniteezverse/zendex-cryptographically-agile-defi
 
