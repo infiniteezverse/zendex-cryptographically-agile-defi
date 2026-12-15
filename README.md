@@ -63,4 +63,4 @@ Design changes are written as ZCIPs. [ZCIP-000](governance/ZCIP-000-process.md) 
 
 ## License
 
-BSD-2-Clause. See [LICENSE](LICENSE).
+Business Source License 1.1 (BSL 1.1). Source-available: non-production use is permitted. Production use requires a commercial license until the Change Date (2030-12-15), after which the work converts to BSD-2-Clause. See [LICENSE](LICENSE).
